@@ -1,0 +1,20 @@
+
+/* Beautiful responsive CSS */
+:root{--bg:#f5f7fb;--card:#fff;--muted:#6b7280;--accent:#2563eb;--radius:10px;--shadow:0 8px 20px rgba(12,24,63,0.08);}
+*{box-sizing:border-box}body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial;margin:0;background:linear-gradient(180deg,#f8fafc,#eef2ff);color:#0b1220;}
+.container{max-width:1000px;margin:0 auto;padding:20px}
+.site-header{padding:14px 0;background:transparent;position:sticky;top:0;backdrop-filter:blur(6px)}
+.brand{font-weight:700;color:var(--accent);text-decoration:none}
+.main-nav a{margin-left:12px;color:var(--muted);text-decoration:none;font-weight:600}
+.hero{padding:36px;background:linear-gradient(90deg,rgba(37,99,235,0.06),rgba(124,58,237,0.04));border-radius:12px;margin-bottom:18px}
+.btn{display:inline-block;padding:10px 16px;background:var(--accent);color:#fff;border-radius:8px;text-decoration:none;border:0;font-weight:700}
+.card{background:var(--card);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);margin-bottom:12px}
+.form-card label{display:block;margin-bottom:10px;font-weight:600}
+.form-card input, .form-card textarea, .form-card select{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef8;background:#fbfdff}
+.form-inline{display:flex;gap:12px;align-items:center}
+.docs{list-style:none;padding-left:0}
+.docs li{padding:8px 0;border-bottom:1px dashed #eef2f8;color:var(--muted)}
+.site-footer{margin-top:28px;padding:18px 0;color:var(--muted)}
+.small-banner{font-size:0.95rem;opacity:0.9}
+.flash{background:rgba(37,99,235,0.08);padding:10px;border-radius:8px;margin-bottom:12px;color:var(--accent)}
+@media(max-width:720px){.form-inline{flex-direction:column}}
